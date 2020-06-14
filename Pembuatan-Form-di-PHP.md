@@ -68,3 +68,34 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
       ![jl smmki](https://user-images.githubusercontent.com/62320918/84592531-4d5a5000-ae81-11ea-8c28-6e919e86bc5e.JPG)
 
    5. Setelah itu push file-file ke github, pastikan kita telah menginstal git. Jika belum maka dpat diinstal melalui https://git-scm.com/download/win
+
+      ![1](https://user-images.githubusercontent.com/62320918/84593203-f7d47200-ae85-11ea-9bdc-ec6270ff493f.JPG)
+
+   6. Jika sudah klik kanan kemudian gitbash here di lokasi tempat folder penyimpanan file yang HTML dan PHP yang 
+      sebelumnya telah dibuat.
+
+      ![2](https://user-images.githubusercontent.com/62320918/84593207-fa36cc00-ae85-11ea-9ded-593a22af6546.jpg)
+
+   7. Masukkan perintah git init untuk menginisialisasi.
+
+      ![3](https://user-images.githubusercontent.com/62320918/84593209-fb67f900-ae85-11ea-91c5-56ab57ea7e97.JPG)
+
+   8. Kemudian git status untuk melihat statusnya.
+
+      ![4](https://user-images.githubusercontent.com/62320918/84593210-fc008f80-ae85-11ea-9ffe-b4fe87f57ac4.JPG)
+
+   9. Masukkan perintah git add . setelah itu perintah git status lagi untuk memastikan bahwa file telah ditambahkan.
+
+      
+
+  10. Kemudian git commit -m "tekweblanjutPHP" atau sesuai nama yang diinginkan.
+
+     ![7](https://user-images.githubusercontent.com/62320918/84593214-fe62e980-ae85-11ea-8eb8-3e29b81d6705.JPG)
+
+  11. Lalu masukkan perintah git remote add origin https://github.com/nurulhfuru/tekweblanjutPHP_1800016114.git.
+
+      ![8](https://user-images.githubusercontent.com/62320918/84593215-fefb8000-ae85-11ea-9fd8-10f83be5b0dc.JPG)
+
+  12. Terakhir masukkan git push -u origin master.
+
+      ![9](https://user-images.githubusercontent.com/62320918/84593216-ff941680-ae85-11ea-8ef5-fdf17fb2a132.JPG)
