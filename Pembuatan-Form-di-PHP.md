@@ -74,7 +74,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
    6. Jika sudah klik kanan kemudian gitbash here di lokasi tempat folder penyimpanan file yang HTML dan PHP yang 
       sebelumnya telah dibuat.
 
-      ![2](https://user-images.githubusercontent.com/62320918/84593207-fa36cc00-ae85-11ea-9ded-593a22af6546.jpg)
+      ![ss an](https://user-images.githubusercontent.com/62320918/84593632-19cef400-ae88-11ea-9a38-ba4ffdd61a5d.jpg)
 
    7. Masukkan perintah git init untuk menginisialisasi.
 
@@ -90,7 +90,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
   10. Kemudian git commit -m "tekweblanjutPHP" atau sesuai nama yang diinginkan.
 
-   
+      ![7](https://user-images.githubusercontent.com/62320918/84593630-16d40380-ae88-11ea-992c-87401dd41060.JPG)
 
   11. Lalu masukkan perintah git remote add origin https://github.com/nurulhfuru/tekweblanjutPHP_1800016114.git.
 
