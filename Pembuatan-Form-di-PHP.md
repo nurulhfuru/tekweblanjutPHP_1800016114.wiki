@@ -64,4 +64,4 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
    4. Setelah diklik Kirim maka output pada aplikasi web di XAMPP seperti berikut.
 
-      ![5](https://user-images.githubusercontent.com/62320918/84572455-09117600-add5-11ea-9857-a70cda7a3e98.JPG)
+      ![jl smmki](https://user-images.githubusercontent.com/62320918/84592531-4d5a5000-ae81-11ea-8c28-6e919e86bc5e.JPG)
