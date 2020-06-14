@@ -84,7 +84,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
       ![4](https://user-images.githubusercontent.com/62320918/84593210-fc008f80-ae85-11ea-9ffe-b4fe87f57ac4.JPG)
 
-   9. Masukkan perintah git add . setelah itu perintah git status lagi untuk memastikan bahwa file telah ditambahkan.
+   9. Masukkan perintah git add . Setelah itu perintah git status lagi untuk memastikan bahwa file telah ditambahkan.
 
       ![git add](https://user-images.githubusercontent.com/62320918/84593682-54d12780-ae88-11ea-9aae-0a2d16ace0b4.JPG)
 
@@ -92,7 +92,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
       ![7](https://user-images.githubusercontent.com/62320918/84593630-16d40380-ae88-11ea-992c-87401dd41060.JPG)
 
-  11. Lalu masukkan perintah git remote add origin https://github.com/nurulhfuru/tekweblanjutPHP_1800016114.git.
+  11. Lalu masukkan perintah git remote add origin https://github.com/nurulhfuru/tekweblanjutPHP_1800016114.git
 
       ![8](https://user-images.githubusercontent.com/62320918/84593215-fefb8000-ae85-11ea-9fd8-10f83be5b0dc.JPG)
 
