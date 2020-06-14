@@ -20,8 +20,9 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
  
    4. Masukkan kode program seperti berikut dengan action merujuk ke file PHP dengan method POST. Kemudian simpan file 
       HTML dengan nama biodata.html. Program HTML maupun PHP diletakkan di c:\xampp\htdocs yang merupakan lokasi default 
-      untuk meletakkan halaman web dan aplikasi web di XAMPP. Kemudian buatlah folder latihan1 atau sesuai nama yang 
-      diinginkan.
+      untuk meletakkan halaman web dan aplikasi web di XAMPP. Kemudian buatlah folder baru, disini saya memberi nama 
+      tekweblanjut, kemudian buat folder baru lagi dengan nama latihan1, agar memudahkan saat push file ke github 
+      nantinya.
   
       ![4 wiki](https://user-images.githubusercontent.com/62320918/84570669-ea59b200-adc9-11ea-93d8-d996afc5fe00.jpg)
 
