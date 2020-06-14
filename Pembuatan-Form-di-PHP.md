@@ -90,7 +90,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
   10. Kemudian git commit -m "tekweblanjutPHP" atau sesuai nama yang diinginkan.
 
-     ![7](https://user-images.githubusercontent.com/62320918/84593214-fe62e980-ae85-11ea-8eb8-3e29b81d6705.JPG)
+   
 
   11. Lalu masukkan perintah git remote add origin https://github.com/nurulhfuru/tekweblanjutPHP_1800016114.git.
 
