@@ -73,4 +73,5 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
 
 
+![lat 2 gbr 1](https://user-images.githubusercontent.com/62320918/84592471-e177e780-ae80-11ea-873e-ac5fac52a1e7.JPG)
 
