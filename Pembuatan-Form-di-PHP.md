@@ -86,7 +86,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
    9. Masukkan perintah git add . setelah itu perintah git status lagi untuk memastikan bahwa file telah ditambahkan.
 
-      
+      ![git add](https://user-images.githubusercontent.com/62320918/84593682-54d12780-ae88-11ea-9aae-0a2d16ace0b4.JPG)
 
   10. Kemudian git commit -m "tekweblanjutPHP" atau sesuai nama yang diinginkan.
 
